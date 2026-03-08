@@ -1,0 +1,81 @@
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 3rem;
+    padding: 1.5rem 0;
+    flex-wrap: wrap;
+}
+
+.pages {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.pageBtn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-width: 42px;
+    height: 42px;
+    padding: 0 1rem;
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.pageBtn:hover:not(.disabled):not(.active) {
+    background: var(--bg-tertiary);
+    border-color: var(--border-hover);
+    color: var(--text-primary);
+}
+
+.pageBtn.active {
+    background: var(--text-primary);
+    border-color: var(--text-primary);
+    color: var(--bg-primary);
+}
+
+.pageBtn.disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+.navBtn {
+    padding: 0 1.25rem;
+}
+
+.navBtn span {
+    display: block;
+}
+
+.ellipsis {
+    color: var(--text-muted);
+    padding: 0 0.25rem;
+}
+
+@media (max-width: 640px) {
+    .navBtn span {
+        display: none;
+    }
+
+    .navBtn {
+        padding: 0;
+        min-width: 42px;
+    }
+
+    .pageBtn {
+        min-width: 38px;
+        height: 38px;
+        font-size: 0.875rem;
+    }
+}
